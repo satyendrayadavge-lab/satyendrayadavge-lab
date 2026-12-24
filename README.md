@@ -1,138 +1,101 @@
+# ✦ SATYENDRA YADAV
 
-<div align="center">
+### AI • DATA • TECHNOLOGY
 
-# Satyendra Yadav
+\<p align="center">
+&#x20; \<a href="[https://satyendrayadavge-lab.github.io/Satyendra-yadav/](https://satyendrayadavge-lab.github.io/Satyendra-yadav/)">
+&#x20;   \<img src="[https://img.shields.io/badge/🚀\_EXPLORE_MY_PORTFOLIO-LIVE_WEBSITE-00CFFF?style=for-the-badge&labelColor=101B32](https://img.shields.io/badge/🚀_EXPLORE_MY_PORTFOLIO-LIVE_WEBSITE-00CFFF?style=for-the-badge\&labelColor=101B32)" alt="Explore My Portfolio"/>
+&#x20; \</a>
+\</p>
 
-### Aspiring Data Analyst | Python Developer
+\<p align="center">
+&#x20; \<b>AI/ML-Focused AIPA–CTS Trainee | BCA Student | Aspiring Data Analyst\</b>
+\</p>
 
-*Learning | Analyzing | Building*
-
-</div>
-
----
-
-## 👋 About Me
-
-Hi, I'm **Satyendra Yadav!** Welcome to my GitHub profile.
-
-- 🎓 I'm currently pursuing **BCA (2nd Year)**.
-- 📊 I'm exploring **Data Analytics and Data Visualization**.
-- 🐍 I'm learning Python programming and improving my coding skills.
-- 📈 I'm interested in Excel, Power BI, SQL, and working with data.
-- 🧹 I'm exploring data cleaning, preprocessing, and analysis.
-- 💡 I enjoy turning raw data into meaningful insights.
-- 🚀 My goal is to build practical projects and grow as a data professional.
+\<p align="center">
+&#x20; \<i>Curious to learn. Committed to building. Focused on growing.\</i>
+\</p>
 
 ---
 
-## 🛠️ Tools & Technologies I'm Exploring
+## 👋 Welcome to My GitHub
 
-<div align="center">
+I’m **Satyendra Yadav**, an aspiring technology professional exploring Artificial Intelligence, Machine Learning, Data Analytics and Python development.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+Currently, I am developing my technical foundation through AIPA–CTS training at **National Skill Training Institute (NSTI), Kanpur**, alongside my BCA studies at **Dr. Rammanohar Lohia Avadh University, Ayodhya**.
 
-</div>
+My goal is to turn what I learn into practical projects, useful solutions and meaningful technical experience.
 
----
+## 🌐 Explore My Portfolio
 
-## 📊 Data Analytics Skills
+\<p align="center">
+&#x20; \<a href="[https://satyendrayadavge-lab.github.io/Satyendra-yadav/](https://satyendrayadavge-lab.github.io/Satyendra-yadav/)">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW_MY_COMPLETE_PORTFOLIO-Visit_Now-101B32?style=for-the-badge&logo=googlechrome&logoColor=00D9FF](https://img.shields.io/badge/VIEW_MY_COMPLETE_PORTFOLIO-Visit_Now-101B32?style=for-the-badge\&logo=googlechrome\&logoColor=00D9FF)" />
+&#x20; \</a>
+\</p>
 
-- 🧹 Data Cleaning and Preprocessing
-- 📈 Exploratory Data Analysis (EDA)
-- 📊 Excel Dashboards and Data Visualization
-- 🔍 Finding Patterns and Generating Insights
-- 🐍 Python Programming Fundamentals
-- 🗄️ Learning SQL for Data Analysis
-- 📉 Learning Power BI and Interactive Reporting
+**My portfolio includes:**
 
----
+- Professional introduction and education
+- Technical skills and learning journey
+- Projects and practical coursework
+- AIPA training and career roadmap
+- Achievements and contact information
+
+## 🎓 Education & Training
+
+| Program       | Institution                       | Timeline      |
+| ------------- | --------------------------------- | ------------- |
+| AIPA – CTS    | NSTI Kanpur                       | 2026–2027     |
+| BCA – Non-NEP | Dr. RML Avadh University, Ayodhya | Expected 2027 |
+
+## ⚡ Technical Skills & Learning Areas
+
+\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</p>
+
+**Areas I am exploring**
+
+- Artificial Intelligence and Machine Learning
+- Data Analytics and Data Visualization
+- Deep Learning fundamentals
+- Business Analysis foundations
+- Python programming and database concepts
+
+*My skills are at different learning and practice stages.*
 
 ## 🚀 Featured Projects
 
-### 1. SKILLSHIFT 2030 — Global AI Workforce Readiness
+### 01 — SKILLSHIFT 2030
 
-📊 An Excel dashboard project exploring workforce skill readiness and skill gaps across regions, industries, and job roles.
+**Global AI Workforce Readiness Dashboard**
 
-**Highlights:**
-- Interactive dashboard design
-- KPI cards and data visualizations
-- Skill gap analysis
-- Region and industry comparisons
-- Slicers for interactive filtering
+An Excel-based team dashboard concept exploring workforce skill gaps through interactive KPIs and filters.
 
-**Tools:** Microsoft Excel, Data Analysis, Data Visualization
+### 02 — Student Performance Analysis
 
-### 2. Student Performance Analysis
+**Academic Data Analysis using Excel**
 
-🎓 An Excel-based project for analyzing student marks, attendance, averages, and academic performance.
+A structured analysis of student marks, attendance, averages and pass/fail outcomes.
 
-**Highlights:**
-- Student performance tracking
-- Total and average marks calculation
-- Pass/fail analysis
-- Conditional formatting
-- Sorting, filtering, and charts
+### 03 — FreshSave India
 
-**Tools:** Microsoft Excel, Formulas, Charts, Conditional Formatting
+**Python + Streamlit Coursework Prototype**
 
-### 3. Python Programming Practice
+A functional coursework prototype exploring food listings, NGO matching and reporting workflows.
 
-🐍 A learning project focused on strengthening Python fundamentals through coding practice.
+\<p align="center">   \<a href="[https://satyendrayadavge-lab.github.io/Satyendra-yadav/](https://satyendrayadavge-lab.github.io/Satyendra-yadav/)">     \<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00CFFF?style=for-the-badge&labelColor=101B32](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00CFFF?style=for-the-badge\&labelColor=101B32)"/>   \</a> \</p>
 
-**Topics I'm exploring:**
-- Variables and Data Types
-- Conditional Statements
-- Loops
-- Functions
-- Lists, Tuples, Sets, and Dictionaries
-- Problem-Solving and Mini Projects
+## 🎯 Current Focus
 
-**Tools:** Python, VS Code
-
----
-
-## 🎯 My Current Goals
-
-- ✅ Strengthen computer fundamentals
-- 🌱 Improve Python programming skills
-- 📊 Build practical Excel dashboards
-- 📚 Learn SQL and Power BI
-- 🚀 Publish projects on GitHub
-- 💼 Prepare for Data Analyst internships
-
----
-
-## 📈 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true)
-
-</div>
-
----
+- Strengthening Python programming fundamentals
+- Practising SQL and database management
+- Developing Excel and Power BI dashboards
+- Learning statistics and data analysis
+- Exploring AI/ML and Generative AI
+- Building practical projects and documenting my work
 
 ## 🤝 Let's Connect
 
-<div align="center">
+\<p align="center">   \<a href="[https://www.linkedin.com/in/satyendra-yadav-analyst](https://www.linkedin.com/in/satyendra-yadav-analyst)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:satyendrayadavge\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/satyendrayadavge-lab](https://github.com/satyendrayadavge-lab)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
 
-I'm always interested in learning, collaborating, and connecting with people in technology and data analytics.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
-
-**Learning every day. Building step by step. Growing with every project.**
-
-</div>
+\<p align="center">   \<b>Learning every day • Building step by step • Growing with every project\</b> \</p>
